@@ -1,3 +1,4 @@
+import utils.session
 from sqlalchemy.orm import aliased
 from sqlalchemy.orm.util import AliasedClass
 
